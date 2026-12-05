@@ -76,7 +76,7 @@ M5 / M6 / M7 离线桌面包将实际使用的三张图集（基础 / 工业 / �
 ## 运行时引擎
 
 - Phaser：MIT 许可证。发布包附 `licenses/Phaser-MIT.txt`，原件来自工程依赖中的 `phaser/LICENSE.md`。
-- 中文界面使用操作系统字体，没有打包第三方字体文件。
+- 中文界面使用项目内的 Canhe Sans / Canhe Title 字体，分别基于 Noto Sans SC 与 Noto Serif SC；SIL Open Font License 1.1 许可随发布包附带。
 
 ## M12 Android 容器与运行库
 
