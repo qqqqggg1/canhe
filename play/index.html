@@ -27,12 +27,15 @@
         position: absolute;
         pointer-events: none;
         object-fit: contain;
-        filter: drop-shadow(0 4px 8px rgba(3, 10, 14, 0.78)) drop-shadow(0 0 1px rgba(235, 188, 125, 0.42));
+        filter: drop-shadow(0 5px 7px #030a0ec7) drop-shadow(0 0 2px #f2ba746b);
         animation: uiPortraitFloat 3.6s ease-in-out infinite;
       }
+      @media (prefers-reduced-motion: reduce) {
+        .ui-portrait { animation: none; }
+      }
     </style>
-    <script type="module" crossorigin src="./assets/index-DbfGFOpY.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-C6mDWO2H.css">
+    <script type="module" crossorigin src="./assets/index-COxJKiNj.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CzWqPZsD.css">
   </head>
   <body>
     <div id="game"></div>
