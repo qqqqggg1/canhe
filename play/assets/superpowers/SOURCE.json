@@ -1,0 +1,156 @@
+{
+  "author": "Pixel-boy / Sparklin Labs",
+  "repository": "https://github.com/sparklinlabs/superpowers-asset-packs",
+  "commit": "e8674a03ab4456802f71f848c4df79eccca23f7a",
+  "license": "CC0-1.0",
+  "sources": {
+    "rpg-battle-system/char/warrior2/sprite-sheet-183-123.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/char/warrior2/sprite-sheet-183-123.png",
+      "sha256": "45d057ea3ca9c458fd013ed2b08cedb3089af9233a6f304bcdbb4f43a992579b"
+    },
+    "rpg-battle-system/monster/slime/sprite-sheet-141x107.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/monster/slime/sprite-sheet-141x107.png",
+      "sha256": "4679b6cfeb276d828dca7f4c6e9032ed371b553af320cbeed05d639f7c90f9ee"
+    },
+    "rpg-battle-system/monster/bat/sprite-sheet-121x89.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/monster/bat/sprite-sheet-121x89.png",
+      "sha256": "daa8a3c873c2814b260b7a48a930a73706821deef041365c034ba2bce545b10d"
+    },
+    "rpg-battle-system/char/warrior/sprite-sheet-240x104.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/char/warrior/sprite-sheet-240x104.png",
+      "sha256": "daa6bc4a52cab56cdf666859230ab0c4398009ae8818f18135a9fef6e2d69eed"
+    },
+    "rpg-battle-system/char/warrior2/faceset.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/char/warrior2/faceset.png",
+      "sha256": "7ae348a825faf7648d441195ebe004b9fe8bbd8d0cf81c450f4c189c9a9fea23"
+    },
+    "rpg-battle-system/item/71.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/71.png",
+      "sha256": "97c754b92db2c5ab45f6271e0b77a225e9d86352e5a31eec265797db1576301b"
+    },
+    "rpg-battle-system/item/69.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/69.png",
+      "sha256": "90939e1c6c3c490850207279197f1a90fda5c790e7ef791861efcb4d24dbb897"
+    },
+    "rpg-battle-system/item/3.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/3.png",
+      "sha256": "a584e8b6a37d183628dfc1cdf50f25cd9f7402592a7aa3ce18be72154dabb878"
+    },
+    "rpg-battle-system/item/39.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/39.png",
+      "sha256": "da89153e2f7111fea883106a965d914d871604d6de1466539cb473458e265ee3"
+    },
+    "rpg-battle-system/item/38.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/38.png",
+      "sha256": "d1439099602e2df8bb2878493b66e50030e85d94feaf804dc069f161e85218eb"
+    },
+    "rpg-battle-system/item/32.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/32.png",
+      "sha256": "1bbfb4e17bebc724d305fac286c76ab7ebd7a9461e3684697f173ce0cc1050b5"
+    },
+    "rpg-battle-system/item/34.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/34.png",
+      "sha256": "793497abb1d292620b595606337ea1ee3f0cf0755d097809932cc70ac2e09737"
+    },
+    "rpg-battle-system/item/77.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/77.png",
+      "sha256": "9bd4b6a541a65da74f833de990343769bf99f60bd37bd39022a0c9c4e8f6a674"
+    },
+    "rpg-battle-system/item/12.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/12.png",
+      "sha256": "3dd9966b580d0312eea6530b58568081c22b82b77e1a86005b24a1af8b750287"
+    },
+    "ninja-adventure/weapons/hammer.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/ninja-adventure/weapons/hammer.png",
+      "sha256": "4571b4fc98ce15ce9d0321be479d8af680b4eaf2c7da43e678002e382f57e42c"
+    },
+    "rpg-battle-system/fx/4.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/fx/4.png",
+      "sha256": "2153c759099d71e290ed533a3b6dc5e6c25891686af61b674b9d42c685197ece"
+    },
+    "rpg-battle-system/fx/1.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/fx/1.png",
+      "sha256": "883fe0adb53aa71a5f9b2cf1934f536946d854c8c5a4cbfa2c1ad8740af4163f"
+    },
+    "rpg-battle-system/fx/7.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/fx/7.png",
+      "sha256": "e07fe2f8194cde255872a025a50fb9c5e6f74b14a8dce1d3d3dae32511c9c4c0"
+    },
+    "rpg-battle-system/fx/11.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/fx/11.png",
+      "sha256": "066ed401bc95ff73e3dbcc12561f1eba765090e26783a6cb61d3a85325974342"
+    },
+    "rpg-battle-system/fx/14.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/fx/14.png",
+      "sha256": "b83de2ee785f2ac9af09d15893af42f91b206006fc78192a33334fe4c7f1595a"
+    },
+    "rpg-battle-system/fx/13.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/fx/13.png",
+      "sha256": "5ef5809ffac8c238c9698af2ee1338fdca451caff2b11b1ff49aa59be4e6fa54"
+    },
+    "rpg-battle-system/item/21.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/21.png",
+      "sha256": "bb8c1088e7b62d0846951980b0a51588eaf54ab4fec71c0771bb3a500a50430d"
+    },
+    "rpg-battle-system/item/42.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/42.png",
+      "sha256": "61558c5063e7f7cdf33c2663b3b5e7c0036cccdeac77b7c9eec91f0a63876568"
+    },
+    "rpg-battle-system/item/50.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/50.png",
+      "sha256": "8bb499ba3dd6a18549d73c0d624e42ea3a17ede6459030bb478da7721ab2b96b"
+    },
+    "rpg-battle-system/item/75.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/75.png",
+      "sha256": "9a596a62488b77e905df406f8b1c2c4478e78cf9a969fe9d3581738a2a294b74"
+    },
+    "rpg-battle-system/item/10.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/10.png",
+      "sha256": "4d7d9090e4c33ee25fc8ab3a9aa47803a54afbe0ddacd3ec68fbbbde9ff1673a"
+    },
+    "rpg-battle-system/item/17.png": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/item/17.png",
+      "sha256": "627a7374f9a138a3dcd3cc59aed441da59b0233a0f4fc4b4690db54a4369a1c1"
+    },
+    "LICENSE.txt": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/LICENSE.txt",
+      "sha256": "36ffd9dc085d529a7e60e1276d73ae5a030b020313e6c5408593a6ae2af39673"
+    },
+    "README.md": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/README.md",
+      "sha256": "210e3d9edc0530c8893d28ebc8e65f0285144aad4f0ba556f2ba5c18aa0e033e"
+    },
+    "rpg-battle-system/README.md": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/rpg-battle-system/README.md",
+      "sha256": "1f823ccd5231efdbc04f38177ec7d4961c8a914e8d65072d8ce78de1d484790d"
+    },
+    "ninja-adventure/README.md": {
+      "url": "https://github.com/sparklinlabs/superpowers-asset-packs/blob/e8674a03ab4456802f71f848c4df79eccca23f7a/ninja-adventure/README.md",
+      "sha256": "3c2c7bd2afbe5c14bcfb884336fdd5f4012aae4259d43cfd266a3d9e34d33b60"
+    }
+  },
+  "derivation": "Cell slicing, fixed anchors, nearest-neighbor scale, transparent atlas packing. New monsters (boar/snake/ghost/mimic/foreman and cave venom/hurler/dropper/abyss) are luminance-remapped, stretched or faded derivations of the pinned CC0 warrior/slime/bat cells already used in this project; no external or AI-generated art. 4.9 expansion (mine/junker/weaver/cannon) and the 4.19 forge biome (magmaslug/pendulum/lens/crucible/sentry) follow the same derivation rules; the pendulum silhouette is derived from the pinned rpg-battle-system slash FX cell.",
+  "atlas": {
+    "path": "assets/superpowers/atlas.png",
+    "sha256": "762f28e8e8d6ace5c05d449ba0b85794a26e04e9620e6e1c78c0f22a0096c388",
+    "frames": 224,
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  "portraits": {
+    "path": "assets/superpowers/warrior2.png",
+    "source": "rpg-battle-system/char/warrior2/sprite-sheet-183-123.png",
+    "sha256": "45d057ea3ca9c458fd013ed2b08cedb3089af9233a6f304bcdbb4f43a992579b",
+    "frames": {
+      "explorer": {
+        "x": 34,
+        "y": 23,
+        "w": 112,
+        "h": 87
+      }
+    },
+    "derivation": "Unmodified original sheet; runtime crops the first pose for UI portraits."
+  }
+}

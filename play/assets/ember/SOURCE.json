@@ -1,0 +1,234 @@
+{
+  "created": "2026-11-17",
+  "generator": "built-in image_gen.imagegen",
+  "updated": "2026-11-24",
+  "provenance": "AI-assisted project artwork; not claimed as original Superpowers CC0 files",
+  "references": "Existing Superpowers CC0 character identities; no Shattered Pixel Dungeon or Flare assets imported",
+  "prompts": "game/art-source/ember/ART-DIRECTION.md",
+  "nativeCanvas": [
+    480,
+    270
+  ],
+  "portraitDensity": 4,
+  "assets": [
+    {
+      "id": "keyart-explorer",
+      "source": "art-source/ember/explorer-source.png",
+      "file": "assets/ember/explorer.png",
+      "size": [
+        576,
+        736
+      ],
+      "mode": "RGBA",
+      "sourceSha256": "c6acb51c8bacca140b7a7f813993a9d9bb7aa839babf19769643dda699f7d7d1",
+      "sha256": "25ab363ffa00c9ba08a39dc6d1f9c191c0ccf702826fde3793e2bf507ff131e9",
+      "bytes": 454354,
+      "derivation": "alpha-bound crop; Lanczos downsample; 4x display density and original baseline"
+    },
+    {
+      "id": "keyart-forge",
+      "source": "art-source/ember/forge-source.png",
+      "file": "assets/ember/forge.png",
+      "size": [
+        480,
+        270
+      ],
+      "mode": "RGB",
+      "sourceSha256": "85cfc82a7efe012950ddd8d6748aef5fe2af46609557e49d1c9be3b77600b0f8",
+      "sha256": "a468e70709cd687b590ebc8581901af643522835b168a26faf36f1f0a5aedfa9",
+      "bytes": 188857,
+      "derivation": "nearest-neighbor resize"
+    },
+    {
+      "id": "keyart-bg-cave",
+      "source": "art-source/ember/bg-cave-source.png",
+      "file": "assets/ember/bg-cave.png",
+      "size": [
+        480,
+        270
+      ],
+      "mode": "RGB",
+      "sourceSha256": "ce08a23eeb10cc47326eecccafc2d914a1020118c3a5b34ee7578a8ced194d58",
+      "sha256": "3ebd58fcb8f09084bd959f86ccd663eba62304af4d4f29768e1f6420c48225fe",
+      "bytes": 147931,
+      "derivation": "Lanczos 480x270 resize"
+    },
+    {
+      "id": "keyart-bg-forge-core",
+      "source": "art-source/ember/bg-forge-core-source.png",
+      "file": "assets/ember/bg-forge-core.png",
+      "size": [
+        480,
+        270
+      ],
+      "mode": "RGB",
+      "sourceSha256": "09a64115603a868d4a2f008b9fc7d1476ce02d049901e286b699b3143058a5f4",
+      "sha256": "78b299c17fb0b0be4cf13b0fad5fc5114d918d8ccee95bd8549f803c22807892",
+      "bytes": 175491,
+      "derivation": "Lanczos 480x270 resize"
+    },
+    {
+      "id": "keyart-bg-spire",
+      "source": "art-source/ember/bg-spire-source.png",
+      "file": "assets/ember/bg-spire.png",
+      "size": [
+        480,
+        270
+      ],
+      "mode": "RGB",
+      "sourceSha256": "d22b545e9bb79f7d9825a9fe70cafbe27d4379224e574466ba454eae2a64296b",
+      "sha256": "2f8f94b56e43228a0350ab900ffc019eeaad7434bcc39681a85cee6be9785654",
+      "bytes": 151393,
+      "derivation": "Lanczos 480x270 resize"
+    },
+    {
+      "id": "keyart-moss",
+      "source": "art-source/ember/moss-source.png",
+      "file": "assets/ember/moss.png",
+      "size": [
+        384,
+        320
+      ],
+      "mode": "RGBA",
+      "sourceSha256": "47635dda911ecf11c60ad6d81ce07e178f3c3a986386328b64a64b512c5652dc",
+      "sha256": "a8502fff290ab5e3e8d45938060bd70b663c881654666d867a178753d935e495",
+      "bytes": 82692,
+      "derivation": "remove alpha values below 8; crop; Lanczos downsample; 4x display density and aligned baseline"
+    },
+    {
+      "id": "keyart-copperwing",
+      "source": "art-source/ember/copperwing-source.png",
+      "file": "assets/ember/copperwing.png",
+      "size": [
+        384,
+        320
+      ],
+      "mode": "RGBA",
+      "sourceSha256": "c4dd8638899740854f433987f305a43c2186f758799677ca22c0fec40111f7c4",
+      "sha256": "b7f70565bd451566b7d64ab093ef1af7038141a731d2fdee0e95db427b09ba3a",
+      "bytes": 73159,
+      "derivation": "remove alpha values below 8; crop; Lanczos downsample; 4x display density and aligned baseline"
+    },
+    {
+      "id": "keyart-acidscale",
+      "source": "art-source/ember/acidscale-portrait-source.png",
+      "file": "assets/ember/acidscale.png",
+      "size": [
+        384,
+        320
+      ],
+      "mode": "RGBA",
+      "sourceSha256": "66d277e3aa42b720d3077a63fc6dda069322ff22d21380a73701ab15715c9b5a",
+      "sha256": "e180f9873b21d7497525202ba2180efae3457dde605374ecbc2dce16ed75a984",
+      "bytes": 92209,
+      "derivation": "remove alpha values below 8; crop; Lanczos downsample; 4x display density and aligned baseline"
+    },
+    {
+      "id": "keyart-wisp",
+      "source": "art-source/ember/wisp-portrait-source.png",
+      "file": "assets/ember/wisp.png",
+      "size": [
+        384,
+        320
+      ],
+      "mode": "RGBA",
+      "sourceSha256": "780a40ab53870f4c5a8c08717ce690fe232ccae9ee06ae42324538d2272bbb44",
+      "sha256": "9d57de3f62f07421a5a9234a04bf55e99195c8a982d3749292bdc003ba36d4f0",
+      "bytes": 60554,
+      "derivation": "remove alpha values below 8; crop; Lanczos downsample; 4x display density and aligned baseline"
+    },
+    {
+      "id": "keyart-hero-avatar",
+      "source": "art-source/ember/hero-avatar-source.png",
+      "file": "assets/ember/hero-avatar.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "sourceSha256": "54fc1bf80c6e38cbdaae19316526ab54a076ae5d39abf57f2d1d0362ab4b29cc",
+      "sha256": "abcd1a5474823a0b9982f0fa39ac1e001d39d8201e77d5488a7e1ee6a7a38d97",
+      "bytes": 22473,
+      "derivation": "remove alpha values below 8; crop; Lanczos downsample to 128x128 RGBA badge"
+    },
+    {
+      "id": "keyart-boss-warden",
+      "source": "art-source/ember/boss-warden-source.png",
+      "file": "assets/ember/boss-warden.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "sourceSha256": "b9a524add7ebea95bb3391283ca901dc82a261d20ac57aeab1841d4f70e6d158",
+      "sha256": "ab26cdf8e0ba8f551d06a19e97e73df37e9ae195f000e18acdb17a15f57a2b5c",
+      "bytes": 25252,
+      "derivation": "remove alpha values below 8; crop; Lanczos downsample to 128x128 RGBA badge"
+    },
+    {
+      "id": "keyart-boss-abyss",
+      "source": "art-source/ember/boss-abyss-source.png",
+      "file": "assets/ember/boss-abyss.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "sourceSha256": "6b1da156f42796a28768afae32d89cff2291350cd75bf8e3ced1b137f985f889",
+      "sha256": "607d030f499bafbdf48d6f26da1c6b0270ce1cf21517daa3ded67a908c859c06",
+      "bytes": 23665,
+      "derivation": "remove alpha values below 8; crop; Lanczos downsample to 128x128 RGBA badge"
+    },
+    {
+      "id": "keyart-boss-crucible",
+      "source": "art-source/ember/boss-crucible-source.png",
+      "file": "assets/ember/boss-crucible.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "sourceSha256": "26ffb116f5f393edb63473ef26c375a7c0a8702406836844db1a4a29d6f9d8fa",
+      "sha256": "6322d02b4231237d929432d6f915e337b1f3934d32f391f413d5f205e26f39b2",
+      "bytes": 23560,
+      "derivation": "remove alpha values below 8; crop; Lanczos downsample to 128x128 RGBA badge"
+    },
+    {
+      "id": "keyart-boss-tempest",
+      "source": "art-source/ember/boss-tempest-source.png",
+      "file": "assets/ember/boss-tempest.png",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "sourceSha256": "699e4b0e47b49b65164d8f1b76a388e1f89974a83082463ee55e8dfab668a3a8",
+      "sha256": "76428ba256ce3e9373091bd5eb8930ab12a1f3d7e02d19727ef5c0cfceab947c",
+      "bytes": 25846,
+      "derivation": "remove alpha values below 8; crop; Lanczos downsample to 128x128 RGBA badge"
+    }
+  ],
+  "thirdPartyAssets": [
+    {
+      "id": "ui-brass-cog",
+      "name": "Cogwheels and Gears",
+      "author": "knekko (Christian Scholz)",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://opengameart.org/content/cogwheels-and-gears",
+      "downloadUrl": "https://opengameart.org/sites/default/files/cogwheels_and_gears.zip",
+      "archiveEntry": "Big/30.png",
+      "archiveSha256": "4036273d4917c3f3f13d03ac6a6e1d0db91947b9c04f6a25291c91aec952ffe7",
+      "source": "art-source/ember/knekko-brass-cog.png",
+      "notice": "art-source/ember/knekko-readme.txt",
+      "file": "assets/ember/brass-cog.png",
+      "size": [
+        30,
+        30
+      ],
+      "mode": "RGBA",
+      "sha256": "b96cb65a0ae929e5b1cdd6cc969f1911f75ac5ea72ab8cead04b7b2c678360e8",
+      "derivation": "unmodified source PNG"
+    }
+  ]
+}
