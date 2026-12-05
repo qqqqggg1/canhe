@@ -1,5 +1,10 @@
 # CREDITS · 素材授权说明
 
+## 2026-12-06 · 界面字体
+
+- 标题与页头使用 Canhe Display，基于郑庆科设计的 [ZCOOL QingKe HuangYou](https://github.com/google/fonts/tree/56328c01842464f3af41632473d3e9a4731b7627/ofl/zcoolqingkehuangyou)。保留标题用字和 ASCII，按照 SIL Open Font License 1.1 重新命名并压缩为 WOFF2。版权和许可随发行包附在 `licenses/CanheDisplay-OFL.txt`。
+- 正文 Canhe Sans 字体补齐当前游戏文本的简体中文字形，保留 400–700 可变字重。默认正文使用 500，菜单操作与部分数值使用 600 或 700。
+
 ## 2026-11-24 · 全面视觉、立绘与特效升级
 
 - 新增三张生态远景（`bg-cave.png` 深窟、`bg-forge-core.png` 熔炉穹顶、`bg-spire.png` 风蚀塔顶，均归一化为 480×270 RGB）及五张像素头像徽章（`hero-avatar.png` 探索者、`boss-warden.png`、`boss-abyss.png`、`boss-crucible.png`、`boss-tempest.png`，归一化为 128×128 RGBA 透明图）。原稿通过内置生图模型对齐本作 `explorer-source.png` / `forge-source.png` 风格生成，头像原稿经四边连通域抠白底并由 `game/scripts/prepare-keyart.py` 归一化记录哈希至 `game/public/assets/ember/SOURCE.json`。
@@ -76,7 +81,7 @@ M5 / M6 / M7 离线桌面包将实际使用的三张图集（基础 / 工业 / �
 ## 运行时引擎
 
 - Phaser：MIT 许可证。发布包附 `licenses/Phaser-MIT.txt`，原件来自工程依赖中的 `phaser/LICENSE.md`。
-- 中文界面使用项目内的 Canhe Sans / Canhe Title 字体，分别基于 Noto Sans SC 与 Noto Serif SC；SIL Open Font License 1.1 许可随发布包附带。
+- 界面正文和数值使用基于 Noto Sans SC 的 Canhe Sans，标题使用 Canhe Display。两个字体均随发行包内嵌，SIL Open Font License 1.1 许可一并附带。
 
 ## M12 Android 容器与运行库
 

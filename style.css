@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "Canhe Display";
+  src: url("fonts/canhe-title.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   color-scheme: dark;
   --ink: #f4ead5;
@@ -18,6 +25,10 @@ a { color: var(--amber); text-underline-offset: 0.2em; }
 a:hover { color: #ffe4ba; }
 a:focus-visible { outline: 2px solid var(--amber); outline-offset: 4px; }
 h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+h1, h2, h3, .wordmark {
+  font-family: "Canhe Display", "Microsoft YaHei", "PingFang SC", sans-serif;
+  font-weight: 400;
+}
 p { text-wrap: pretty; }
 figcaption { color: var(--muted); font-size: 0.875rem; margin-top: 8px; }
 section[id] { scroll-margin-top: 24px; }
@@ -35,7 +46,7 @@ section[id] { scroll-margin-top: 24px; }
   border-bottom: 1px solid var(--line);
 }
 .wordmark, .site-header nav { display: flex; align-items: center; gap: 12px; }
-.wordmark { color: var(--ink); text-decoration: none; font-weight: 700; }
+.wordmark { color: var(--ink); text-decoration: none; font-size: 1.125rem; }
 .wordmark img { image-rendering: pixelated; }
 .wordmark-en { font-size: 0.75rem; color: var(--muted); margin-inline-start: 8px; font-weight: 400; }
 .site-header nav a { color: var(--ink); font-size: 0.875rem; padding: 8px 4px; text-decoration: none; }
