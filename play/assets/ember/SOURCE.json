@@ -1,7 +1,7 @@
 {
   "created": "2026-11-17",
   "generator": "built-in image_gen.imagegen",
-  "updated": "2026-11-24",
+  "updated": "2026-12-06",
   "provenance": "AI-assisted project artwork; not claimed as original Superpowers CC0 files",
   "references": "Existing Superpowers CC0 character identities; no Shattered Pixel Dungeon or Flare assets imported",
   "prompts": "game/art-source/ember/ART-DIRECTION.md",
@@ -24,6 +24,20 @@
       "sha256": "25ab363ffa00c9ba08a39dc6d1f9c191c0ccf702826fde3793e2bf507ff131e9",
       "bytes": 454354,
       "derivation": "alpha-bound crop; Lanczos downsample; 4x display density and original baseline"
+    },
+    {
+      "id": "keyart-equipment-bust",
+      "source": "art-source/ember/equipment-bust-source.png",
+      "file": "assets/ember/equipment-bust.png",
+      "size": [
+        368,
+        472
+      ],
+      "mode": "RGBA",
+      "sourceSha256": "911162e68aa05a4d00b75d16b427f32185c24f3581aeadc79f7d0011a22387b3",
+      "sha256": "8bdee216b3fc101843f51499e2acbb3e377914b4b91f6fe55d072fddef79584b",
+      "bytes": 198817,
+      "derivation": "remove alpha values below 8; crop; Lanczos downsample; 4x display density and aligned baseline"
     },
     {
       "id": "keyart-forge",

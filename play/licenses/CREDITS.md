@@ -1,5 +1,9 @@
 # CREDITS · 素材授权说明
 
+## 2026-12-06 · 装备立绘
+
+- 装备半身像基于本作炉心行者原立绘和头像，由内置 ImageGen 辅助创作。透明原稿、提示词和尺寸规则保存在 `game/art-source/ember/`，运行时文件及校验值见 `game/public/assets/ember/SOURCE.json`。
+
 ## 2026-12-06 · 界面字体
 
 - 标题与页头使用 Canhe Display，基于郑庆科设计的 [ZCOOL QingKe HuangYou](https://github.com/google/fonts/tree/56328c01842464f3af41632473d3e9a4731b7627/ofl/zcoolqingkehuangyou)。保留标题用字和 ASCII，按照 SIL Open Font License 1.1 重新命名并压缩为 WOFF2。版权和许可随发行包附在 `licenses/CanheDisplay-OFL.txt`。
